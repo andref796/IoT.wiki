@@ -57,6 +57,6 @@ In total, 5 files must be downloaded:
 * the two public and private keys (*.pem.key) 
 * Two Root CA Certificates (*.pem)
 
-![image | 50x50](https://github.com/andref796/IoT/assets/14837860/b6b31fdc-e6f9-40ee-b5fb-e62fa0f03395)
+![image](https://github.com/andref796/IoT/assets/14837860/b6b31fdc-e6f9-40ee-b5fb-e62fa0f03395)
 
 Finally the "Thing" will be created !!!!
