@@ -17,7 +17,7 @@ On the left panel of the page you can find several tools that will allow you to 
 The “Monitor” section is useful to verify the successful connections and the messages published by the clients, this as a debug tool to verify that a device was connected correctly.
 
 
-![image](https://github.com/andref796/IoT/assets/14837860/72f2f2c0-33a9-4aae-bc9d-472063a787a4 width="400")
+![image](https://github.com/andref796/IoT/assets/14837860/72f2f2c0-33a9-4aae-bc9d-472063a787a4)
 
 
 In the "**Test**" section you can simulate an MQTT client either to send or receive messages under an established topic.
